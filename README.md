@@ -9,7 +9,7 @@ Website: https://eno-record-share.vercel.app
 ## First time you open it
 
 1. Open the .dmg and drag ENO Record-Share into Applications.
-2. Right-click the app and choose **Open**. If macOS still blocks it: System Settings → Privacy & Security → **Open Anyway**.
+2. Open the app. macOS says it was "Not Opened": click **Done** (not Move to Trash), then System Settings → Privacy & Security → scroll down → **Open Anyway**. You only do this once.
 3. Allow **Screen Recording**, **Microphone** and **Accessibility** when the app asks.
 
 ## Licence
